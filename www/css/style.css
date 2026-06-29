@@ -1,0 +1,397 @@
+/*=============================================================================
+  style.css
+  Ebola Surveillance Dashboard
+  Responsive Desktop-Preserved Theme
+  Author: Koissi Savi
+=============================================================================*/
+
+/*--------------------------------------------------------------------------
+GLOBAL TYPOGRAPHY
+--------------------------------------------------------------------------*/
+
+html,
+body,
+p,
+div,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+input,
+button,
+select,
+textarea,
+label {
+  font-family:
+    "Garamond",
+    "EB Garamond",
+    "Baskerville",
+    "Georgia",
+    serif !important;
+}
+
+/*---------------------------------------------------------------------------
+PAGE
+---------------------------------------------------------------------------*/
+
+html,
+body{
+  background:#F8F9FA;
+  overflow-x:hidden;
+}
+
+/*---------------------------------------------------------------------------
+NAVBAR
+---------------------------------------------------------------------------*/
+
+.navbar{
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(15,32,39,.88),
+      rgba(32,58,67,.88),
+      rgba(44,83,100,.88)
+    ) !important;
+
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+
+  border:none !important;
+
+  min-height:72px;
+}
+
+.navbar-brand,
+.navbar a,
+.nav-link{
+
+  color:#ffffff !important;
+
+  text-shadow:
+    0 1px 3px rgba(0,0,0,.30);
+
+  font-weight:600;
+}
+
+.navbar-nav .nav-link.active{
+
+  color:#ffffff !important;
+
+  border-bottom:
+    3px solid #e74c3c;
+}
+
+/*---------------------------------------------------------------------------
+SIDEBAR
+---------------------------------------------------------------------------*/
+
+.sidebar{
+
+  background:#ffffff;
+
+  border-right:
+    1px solid rgba(0,0,0,.08);
+
+  padding:20px;
+}
+
+.sidebar .form-group{
+
+  margin-bottom:18px;
+}
+
+/*---------------------------------------------------------------------------
+CARDS
+---------------------------------------------------------------------------*/
+
+.card{
+
+  border:none !important;
+
+  border-radius:20px !important;
+
+  background:white;
+
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,.12);
+
+  transition:
+    all .25s ease;
+}
+
+.card:hover{
+
+  transform:translateY(-3px);
+
+  box-shadow:
+    0 18px 40px rgba(0,0,0,.16);
+}
+
+.card-header{
+
+  font-weight:700;
+}
+
+/*---------------------------------------------------------------------------
+VALUE BOXES
+---------------------------------------------------------------------------*/
+
+.value-box{
+
+  border-radius:18px;
+
+  transition:.30s;
+}
+
+.value-box:hover{
+
+  transform:translateY(-8px);
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,.15);
+}
+
+/*---------------------------------------------------------------------------
+PLOTLY
+---------------------------------------------------------------------------*/
+
+.js-plotly-plot{
+
+  width:100% !important;
+}
+
+.plot-container{
+
+  width:100% !important;
+}
+
+/*---------------------------------------------------------------------------
+LEAFLET
+---------------------------------------------------------------------------*/
+
+.leaflet-container{
+
+  border-radius:20px;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,.15);
+}
+
+/*---------------------------------------------------------------------------
+TABLES
+---------------------------------------------------------------------------*/
+
+.dataTables_wrapper{
+
+  background:white;
+
+  border-radius:20px;
+
+  padding:20px;
+}
+
+/*---------------------------------------------------------------------------
+BUTTONS
+---------------------------------------------------------------------------*/
+
+.btn{
+
+  border-radius:50px;
+
+  padding:
+    10px 24px;
+
+  font-weight:600;
+
+  transition:.2s;
+}
+
+.btn:hover{
+
+  transform:translateY(-2px);
+}
+
+/*---------------------------------------------------------------------------
+INPUTS
+---------------------------------------------------------------------------*/
+
+.form-control,
+.selectize-input{
+
+  border-radius:12px !important;
+}
+
+/*---------------------------------------------------------------------------
+FOOTER
+---------------------------------------------------------------------------*/
+
+footer{
+
+  font-size:12px;
+}
+
+/*---------------------------------------------------------------------------
+SCROLLBAR
+---------------------------------------------------------------------------*/
+
+::-webkit-scrollbar{
+
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:#2E86DE;
+
+  border-radius:10px;
+}
+
+/*=============================================================================
+RESPONSIVE PRESERVATION
+These rules keep the dashboard looking almost identical to desktop.
+=============================================================================*/
+
+/*---------------------------------------------------------------------------
+Large tablets
+---------------------------------------------------------------------------*/
+
+@media (max-width:1200px){
+
+  body{
+
+    zoom:0.95;
+  }
+
+}
+
+/*---------------------------------------------------------------------------
+Small tablets
+---------------------------------------------------------------------------*/
+
+@media (max-width:992px){
+
+  body{
+
+    zoom:0.88;
+  }
+
+  .navbar{
+
+    min-height:68px;
+  }
+
+}
+
+/*---------------------------------------------------------------------------
+Phones
+---------------------------------------------------------------------------*/
+
+@media (max-width:768px){
+
+  html,
+  body{
+
+    overflow-x:auto;
+  }
+
+  /*
+    Keep desktop layout instead of collapsing everything.
+  */
+
+  .container-fluid,
+  .container{
+
+    min-width:1280px;
+  }
+
+  /*
+    Scale entire dashboard.
+  */
+
+  body{
+
+    zoom:0.60;
+  }
+
+  /*
+    Preserve card proportions.
+  */
+
+  .card{
+
+    margin-bottom:20px;
+  }
+
+  /*
+    Prevent navbar wrapping.
+  */
+
+  .navbar{
+
+    white-space:nowrap;
+  }
+
+  .navbar-nav{
+
+    flex-wrap:nowrap;
+  }
+
+  /*
+    Keep plot size identical.
+  */
+
+  .js-plotly-plot{
+
+    min-width:700px;
+  }
+
+  .leaflet-container{
+
+    min-width:700px;
+  }
+
+}
+
+/*---------------------------------------------------------------------------
+Very small phones
+---------------------------------------------------------------------------*/
+
+@media (max-width:480px){
+
+  body{
+
+    zoom:0.48;
+  }
+
+  .container-fluid,
+  .container{
+
+    min-width:1280px;
+  }
+
+  .navbar{
+
+    min-height:64px;
+  }
+
+}
+
+/*---------------------------------------------------------------------------
+Landscape phones
+---------------------------------------------------------------------------*/
+
+@media (max-height:500px){
+
+  body{
+
+    zoom:0.55;
+  }
+
+}

@@ -1,0 +1,13 @@
+name: Ebola_dashboard
+title: Ebola_dashboard
+username: koissi
+account: koissi
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17547165
+bundleId: 12190692
+url: https://koissi.shinyapps.io/Ebola_dashboard/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .Renviron|auto.sh|automate_pipeline.sh|data/ebola_compr.csv|data/ebola_comprehensive.csv|data/ebola_cplt.csv|logs/cron_pipeline.log
